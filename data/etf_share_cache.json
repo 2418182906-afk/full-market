@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09 11:58:43",
+  "updated_at": "2026-12-10 05:57:38",
   "start_date": "2024-06-03",
-  "end_date": "2026-12-08",
-  "total_days": 612,
+  "end_date": "2026-12-09",
+  "total_days": 613,
   "indices_meta": [
     {
       "code": "sh000688",
@@ -753,7 +753,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "indices_data": {
     "sh000688": {
@@ -9952,6 +9953,16 @@
       "512500": 20.5201,
       "560010": 31.7462,
       "588000": 1037.7867
+    },
+    "2026-12-09": {
+      "510050": 248.5327,
+      "510300": 593.4649,
+      "510330": 234.5605,
+      "510500": 142.8977,
+      "512100": 329.6722,
+      "512500": 20.3361,
+      "560010": 30.8862,
+      "588000": 1025.3367
     }
   },
   "broad_market": {
@@ -10567,7 +10578,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
     ],
     "groups": [
       {
@@ -11202,7 +11214,8 @@
           271.213,
           267.343,
           270.817,
-          267.892
+          267.892,
+          267.1
         ],
         "counts": [
           2,
@@ -11816,22 +11829,23 @@
           3,
           3,
           3,
+          3,
           3
         ],
-        "latest": 267.892,
-        "change1": -2.925,
+        "latest": 267.1,
+        "change1": -0.792,
         "details": [
           {
             "code": "510050",
             "name": "50ETF",
             "exchange": "SSE",
-            "shares": 249.2167
+            "shares": 248.5327
           },
           {
             "code": "510100",
             "name": "SZ50ETF",
             "exchange": "SSE",
-            "shares": 9.4551
+            "shares": 9.3471
           },
           {
             "code": "530000",
@@ -12480,7 +12494,8 @@
           2136875.9313,
           2130164.2833,
           2134322.6223,
-          2131979.0133
+          2131979.0133,
+          2129637.2943
         ],
         "counts": [
           6,
@@ -13094,34 +13109,35 @@
           6,
           6,
           6,
+          6,
           6
         ],
-        "latest": 2131979.0133,
-        "change1": -2343.609,
+        "latest": 2129637.2943,
+        "change1": -2341.719,
         "details": [
           {
             "code": "159919",
             "name": "沪深300ETF嘉实",
             "exchange": "SZSE",
-            "shares": 2130681.6676
+            "shares": 2128341.6676
           },
           {
             "code": "510300",
             "name": "300ETF",
             "exchange": "SSE",
-            "shares": 594.5359
+            "shares": 593.4649
           },
           {
             "code": "510310",
             "name": "HS300ETF",
             "exchange": "SSE",
-            "shares": 335.9494
+            "shares": 335.4904
           },
           {
             "code": "510330",
             "name": "华夏300",
             "exchange": "SSE",
-            "shares": 234.7495
+            "shares": 234.5605
           },
           {
             "code": "515330",
@@ -13770,7 +13786,8 @@
           327828.0703,
           319333.5623,
           324832.7703,
-          328333.9783
+          328333.9783,
+          489130.9103
         ],
         "counts": [
           3,
@@ -14384,28 +14401,29 @@
           3,
           3,
           3,
+          3,
           3
         ],
-        "latest": 328333.9783,
-        "change1": 3501.208,
+        "latest": 489130.9103,
+        "change1": 160796.932,
         "details": [
           {
             "code": "159922",
             "name": "中证500ETF嘉实",
             "exchange": "SZSE",
-            "shares": 328167.6765
+            "shares": 488967.6765
           },
           {
             "code": "510500",
             "name": "500ETF",
             "exchange": "SSE",
-            "shares": 145.7817
+            "shares": 142.8977
           },
           {
             "code": "512500",
             "name": "中证500",
             "exchange": "SSE",
-            "shares": 20.5201
+            "shares": 20.3361
           }
         ],
         "missing_days": []
@@ -15046,7 +15064,8 @@
           555954.0111,
           513343.9511,
           513944.6711,
-          553456.4511
+          553456.4511,
+          511444.6511
         ],
         "counts": [
           5,
@@ -15660,40 +15679,41 @@
           5,
           5,
           5,
+          5,
           5
         ],
-        "latest": 553456.4511,
-        "change1": 39511.78,
+        "latest": 511444.6511,
+        "change1": -42011.8,
         "details": [
           {
             "code": "159845",
             "name": "中证1000ETF华夏",
             "exchange": "SZSE",
-            "shares": 309342.5606
+            "shares": 278142.5606
           },
           {
             "code": "159633",
             "name": "中证1000ETF易方达",
             "exchange": "SZSE",
-            "shares": 146216.2658
+            "shares": 140016.2658
           },
           {
             "code": "159629",
             "name": "中证1000ETF富国",
             "exchange": "SZSE",
-            "shares": 97525.2663
+            "shares": 92925.2663
           },
           {
             "code": "512100",
             "name": "1000ETF",
             "exchange": "SSE",
-            "shares": 340.6122
+            "shares": 329.6722
           },
           {
             "code": "560010",
             "name": "1000基金",
             "exchange": "SSE",
-            "shares": 31.7462
+            "shares": 30.8862
           }
         ],
         "missing_days": []
@@ -16340,7 +16360,8 @@
           8956087.3443,
           8855279.7543,
           8861274.4443,
-          8812370.2143
+          8812370.2143,
+          8748167.9343
         ],
         "counts": [
           0,
@@ -16954,58 +16975,59 @@
           8,
           8,
           8,
+          8,
           8
         ],
-        "latest": 8812370.2143,
-        "change1": -48904.23,
+        "latest": 8748167.9343,
+        "change1": -64202.28,
         "details": [
           {
             "code": "159352",
             "name": "A500ETF南方",
             "exchange": "SZSE",
-            "shares": 3001210.1746
+            "shares": 2982610.1746
           },
           {
             "code": "159361",
             "name": "A500ETF易方达",
             "exchange": "SZSE",
-            "shares": 2492609.0279
+            "shares": 2473109.0279
           },
           {
             "code": "159338",
             "name": "中证A500ETF国泰",
             "exchange": "SZSE",
-            "shares": 2482408.6664
+            "shares": 2460208.6664
           },
           {
             "code": "159351",
             "name": "A500ETF嘉实",
             "exchange": "SZSE",
-            "shares": 835412.3357
+            "shares": 831512.3357
           },
           {
             "code": "563360",
             "name": "A500基金",
             "exchange": "SSE",
-            "shares": 371.1199
+            "shares": 370.4299
           },
           {
             "code": "512050",
             "name": "A500E",
             "exchange": "SSE",
-            "shares": 172.4299
+            "shares": 171.4699
           },
           {
             "code": "563800",
             "name": "A500龙头",
             "exchange": "SSE",
-            "shares": 110.4798
+            "shares": 110.1498
           },
           {
             "code": "563220",
             "name": "A500富国",
             "exchange": "SSE",
-            "shares": 75.9801
+            "shares": 75.6801
           }
         ],
         "missing_days": [
@@ -17734,7 +17756,8 @@
           1812.3988,
           1849.6838,
           1847.0938,
-          1856.5788
+          1856.5788,
+          1886.2388
         ],
         "counts": [
           5,
@@ -18348,40 +18371,41 @@
           5,
           5,
           5,
+          5,
           5
         ],
-        "latest": 1856.5788,
-        "change1": 9.485,
+        "latest": 1886.2388,
+        "change1": 29.66,
         "details": [
           {
             "code": "588000",
             "name": "科创50",
             "exchange": "SSE",
-            "shares": 1037.7867
+            "shares": 1025.3367
           },
           {
             "code": "588080",
             "name": "科创板50",
             "exchange": "SSE",
-            "shares": 587.3263
+            "shares": 631.5763
           },
           {
             "code": "588060",
             "name": "上证科创",
             "exchange": "SSE",
-            "shares": 111.1314
+            "shares": 109.3314
           },
           {
             "code": "588050",
             "name": "科创ETF",
             "exchange": "SSE",
-            "shares": 68.4124
+            "shares": 68.3524
           },
           {
             "code": "588220",
             "name": "科创100F",
             "exchange": "SSE",
-            "shares": 51.922
+            "shares": 51.642
           }
         ],
         "missing_days": []
@@ -19022,7 +19046,8 @@
           10975560.5468,
           11102680.5468,
           11273150.5468,
-          11266310.5468
+          11266310.5468,
+          11421180.5468
         ],
         "counts": [
           5,
@@ -19636,40 +19661,41 @@
           5,
           5,
           5,
+          5,
           5
         ],
-        "latest": 11266310.5468,
-        "change1": -6840.0,
+        "latest": 11421180.5468,
+        "change1": 154870.0,
         "details": [
           {
             "code": "159915",
             "name": "创业板ETF易方达",
             "exchange": "SZSE",
-            "shares": 5993845.4936
+            "shares": 5993745.4936
           },
           {
             "code": "159949",
             "name": "创业板50ETF华安",
             "exchange": "SZSE",
-            "shares": 2566478.5113
+            "shares": 2578778.5113
           },
           {
             "code": "159952",
             "name": "创业板ETF广发",
             "exchange": "SZSE",
-            "shares": 1558168.4929
+            "shares": 1689238.4929
           },
           {
             "code": "159977",
             "name": "创业板ETF天弘",
             "exchange": "SZSE",
-            "shares": 681187.282
+            "shares": 686987.282
           },
           {
             "code": "159682",
             "name": "创业板50ETF景顺",
             "exchange": "SZSE",
-            "shares": 466630.767
+            "shares": 472430.767
           }
         ],
         "missing_days": []
@@ -20287,7 +20313,8 @@
       22954389.5156,
       22922919.1246,
       23109642.9656,
-      23094574.6746
+      23094574.6746,
+      23301714.6756
     ],
     "total_count": [
       26,
@@ -20901,10 +20928,11 @@
       35,
       35,
       35,
+      35,
       35
     ],
-    "total_latest": 23094574.6746,
-    "total_change1": -15068.291,
+    "total_latest": 23301714.6756,
+    "total_change1": 207140.001,
     "expected_total": 35,
     "observed_total": 35,
     "missing_codes": [],
@@ -20917,32 +20945,12 @@
       "STAR": 5,
       "CHINEXT": 5
     },
-    "updated_at": "2026-12-09 11:58:42",
+    "updated_at": "2026-12-10 05:57:38",
     "source": "上海证券交易所、深圳证券交易所公开ETF份额披露",
-    "errors": [
-      "SSE 2026-12-01: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-01&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L",
-      "SSE 2026-12-02: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-02&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L",
-      "SSE 2026-12-04: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-04&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L",
-      "SSE 2026-12-03: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-03&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L",
-      "SSE 2026-12-07: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-07&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L",
-      "SSE 2026-12-05: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-05&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L",
-      "SSE 2026-12-06: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-06&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L",
-      "SSE 2026-12-08: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-08&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L",
-      "SSE 2026-12-09: 403 Client Error: Forbidden for url: https://query.sse.com.cn/commonQuery.do?isPagination=true&pageHelp.pageSize=10000&pageHelp.pageNo=1&STAT_DATE=2026-12-09&sqlId=COMMON_SSE_ZQPZ_ETFZL_XXPL_ETFGM_SEARCH_L"
-    ],
-    "partial_dates": [
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09"
-    ],
+    "errors": [],
+    "partial_dates": [],
     "start_date": "2024-06-03",
-    "end_date": "2026-12-08",
+    "end_date": "2026-12-09",
     "note": "单位：亿份（非资产规模亿元，低净值宽基份额可能高于高净值沪深300）。本页面仅统计固定代码白名单中的35只指定宽基ETF。七大系列分别为上证50、沪深300、中证500、中证1000、中证A500、科创宽基及创业板。不自动纳入同系列其他ETF。分类完全依据ETF代码，不依赖基金简称。实际披露数量以交易所数据为准。缺失日不以前值填充。全市场合计指本页35只指定ETF合计。"
   }
 }
