@@ -1,8 +1,8 @@
 {
   "classification_version": 6,
-  "updated_at": "2026-12-26 06:38:00",
+  "updated_at": "2026-12-29 00:18:46",
   "start_date": "2024-06-03",
-  "end_date": "2026-12-25",
+  "end_date": "2026-12-28",
   "by_date": {
     "2024-06-03": {
       "510050": {
@@ -148463,6 +148463,253 @@
         "group": "CHINEXT",
         "shares_10k": 7489872820.0
       }
+    },
+    "2026-12-28": {
+      "510050": {
+        "code": "510050",
+        "name": "50ETF",
+        "exchange": "SSE",
+        "group": "50",
+        "shares_10k": 2697906.68
+      },
+      "510100": {
+        "code": "510100",
+        "name": "SZ50ETF",
+        "exchange": "SSE",
+        "group": "50",
+        "shares_10k": 91490.68
+      },
+      "510300": {
+        "code": "510300",
+        "name": "300ETF",
+        "exchange": "SSE",
+        "group": "300",
+        "shares_10k": 6838608.77
+      },
+      "510310": {
+        "code": "510310",
+        "name": "HS300ETF",
+        "exchange": "SSE",
+        "group": "300",
+        "shares_10k": 3784654.4
+      },
+      "510330": {
+        "code": "510330",
+        "name": "华夏300",
+        "exchange": "SSE",
+        "group": "300",
+        "shares_10k": 2519844.98
+      },
+      "510360": {
+        "code": "510360",
+        "name": "广发300",
+        "exchange": "SSE",
+        "group": "300",
+        "shares_10k": 318838.12
+      },
+      "510500": {
+        "code": "510500",
+        "name": "500ETF",
+        "exchange": "SSE",
+        "group": "500",
+        "shares_10k": 1434656.86
+      },
+      "512050": {
+        "code": "512050",
+        "name": "A500E",
+        "exchange": "SSE",
+        "group": "A500",
+        "shares_10k": 1667899.22
+      },
+      "512100": {
+        "code": "512100",
+        "name": "1000ETF",
+        "exchange": "SSE",
+        "group": "1000",
+        "shares_10k": 3116721.76
+      },
+      "512500": {
+        "code": "512500",
+        "name": "中证500",
+        "exchange": "SSE",
+        "group": "500",
+        "shares_10k": 392800.88
+      },
+      "515330": {
+        "code": "515330",
+        "name": "天弘300",
+        "exchange": "SSE",
+        "group": "300",
+        "shares_10k": 1023570.95
+      },
+      "530000": {
+        "code": "530000",
+        "name": "50ETF基",
+        "exchange": "SSE",
+        "group": "50",
+        "shares_10k": 92002.94
+      },
+      "560010": {
+        "code": "560010",
+        "name": "1000基金",
+        "exchange": "SSE",
+        "group": "1000",
+        "shares_10k": 786262.17
+      },
+      "563220": {
+        "code": "563220",
+        "name": "A500富国",
+        "exchange": "SSE",
+        "group": "A500",
+        "shares_10k": 722601.37
+      },
+      "563360": {
+        "code": "563360",
+        "name": "A500基金",
+        "exchange": "SSE",
+        "group": "A500",
+        "shares_10k": 3612798.74
+      },
+      "563800": {
+        "code": "563800",
+        "name": "A500龙头",
+        "exchange": "SSE",
+        "group": "A500",
+        "shares_10k": 1096397.81
+      },
+      "588000": {
+        "code": "588000",
+        "name": "科创50",
+        "exchange": "SSE",
+        "group": "STAR",
+        "shares_10k": 10780466.82
+      },
+      "588050": {
+        "code": "588050",
+        "name": "科创ETF",
+        "exchange": "SSE",
+        "group": "STAR",
+        "shares_10k": 667924.13
+      },
+      "588060": {
+        "code": "588060",
+        "name": "上证科创",
+        "exchange": "SSE",
+        "group": "STAR",
+        "shares_10k": 2308914.0
+      },
+      "588080": {
+        "code": "588080",
+        "name": "科创板50",
+        "exchange": "SSE",
+        "group": "STAR",
+        "shares_10k": 8566362.81
+      },
+      "588220": {
+        "code": "588220",
+        "name": "科创100F",
+        "exchange": "SSE",
+        "group": "STAR",
+        "shares_10k": 482819.79
+      },
+      "159338": {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "exchange": "SZSE",
+        "group": "A500",
+        "shares_10k": 25454086664.0
+      },
+      "159351": {
+        "code": "159351",
+        "name": "A500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "A500",
+        "shares_10k": 8387123357.0
+      },
+      "159352": {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "exchange": "SZSE",
+        "group": "A500",
+        "shares_10k": 29421101746.0
+      },
+      "159361": {
+        "code": "159361",
+        "name": "A500ETF易方达",
+        "exchange": "SZSE",
+        "group": "A500",
+        "shares_10k": 25199090279.0
+      },
+      "159629": {
+        "code": "159629",
+        "name": "中证1000ETF富国",
+        "exchange": "SZSE",
+        "group": "1000",
+        "shares_10k": 1337252663.0
+      },
+      "159633": {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "exchange": "SZSE",
+        "group": "1000",
+        "shares_10k": 1418162658.0
+      },
+      "159682": {
+        "code": "159682",
+        "name": "创业板50ETF景顺",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "shares_10k": 4945307670.0
+      },
+      "159845": {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "exchange": "SZSE",
+        "group": "1000",
+        "shares_10k": 4167425606.0
+      },
+      "159915": {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "shares_10k": 67659454936.0
+      },
+      "159919": {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "exchange": "SZSE",
+        "group": "300",
+        "shares_10k": 21297816676.0
+      },
+      "159922": {
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "exchange": "SZSE",
+        "group": "500",
+        "shares_10k": 9981676765.0
+      },
+      "159949": {
+        "code": "159949",
+        "name": "创业板50ETF华安",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "shares_10k": 27055785113.0
+      },
+      "159952": {
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "shares_10k": 18126584929.0
+      },
+      "159977": {
+        "code": "159977",
+        "name": "创业板ETF天弘",
+        "exchange": "SZSE",
+        "group": "CHINEXT",
+        "shares_10k": 7563872820.0
+      }
     }
   },
   "groups": [
@@ -148503,7 +148750,7 @@
     }
   ],
   "partial_dates": [],
-  "last_attempt": "2026-12-26T06:38:00",
+  "last_attempt": "2026-12-29T00:18:46",
   "errors": [],
   "source": "上海证券交易所、深圳证券交易所公开ETF份额披露"
 }
