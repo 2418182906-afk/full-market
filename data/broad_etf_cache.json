@@ -1,6 +1,6 @@
 {
   "classification_version": 6,
-  "updated_at": "2026-12-31 21:33:42",
+  "updated_at": "2027-01-01 07:38:06",
   "start_date": "2024-06-03",
   "end_date": "2026-12-31",
   "by_date": {
@@ -149491,7 +149491,7 @@
     }
   ],
   "partial_dates": [],
-  "last_attempt": "2026-12-31T21:33:42",
+  "last_attempt": "2027-01-01T07:38:06",
   "errors": [],
   "source": "上海证券交易所、深圳证券交易所公开ETF份额披露"
 }
